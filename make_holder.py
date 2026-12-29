@@ -21,7 +21,7 @@ with open(argv[0]) as config_file:
 # set defaults
 config.setdefault('holder_keywords', {})
 config.setdefault('output_path', os.getcwd())
-config.setdefault('ouput_name', 'holder')
+config.setdefault('output_name', 'holder')
 
 # make default object
 bpy.ops.object.tu_holder()
